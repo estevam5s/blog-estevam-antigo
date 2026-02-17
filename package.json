@@ -8,7 +8,7 @@
     "postinstall": "rm -rf exampleSite/themes/geeky-hugo && mkdir -p exampleSite/themes && ln -sf ../.. exampleSite/themes/geeky-hugo",
     "dev": "cd exampleSite; hugo server || hugo server --themesDir ../..",
     "test": "cd exampleSite; hugo server --themesDir ../.. --disableFastRender --navigateToChanged --buildDrafts --buildExpired --buildFuture --watch --forceSyncStatic -e production --minify",
-    "build": "cd exampleSite && hugo --themesDir ../..",
+    "build": "cd exampleSite && hugo",
     "update": "hugo mod clean && hugo mod get -u ./... && hugo mod tidy"
   }
 }
