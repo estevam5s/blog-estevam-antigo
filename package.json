@@ -5,9 +5,10 @@
   "author": "statichunt",
   "scripts": {
     "install": "curl -sL https://go.dev/dl/go1.22.0.linux-amd64.tar.gz -o /tmp/go.tar.gz && tar -C /tmp -xzf /tmp/go.tar.gz && export PATH=$PATH:/tmp/go/bin && curl -sL https://github.com/gohugoio/hugo/releases/download/v0.155.3/hugo_extended_0.155.3_linux-amd64.tar.gz | tar -xz -C /tmp && mv /tmp/hugo /usr/local/bin/hugo",
+    "postinstall": "mkdir -p exampleSite/themes && ln -sf ../.. exampleSite/themes/geeky-hugo",
     "dev": "cd exampleSite; hugo server || hugo server --themesDir ../..",
     "test": "cd exampleSite; hugo server --themesDir ../.. --disableFastRender --navigateToChanged --buildDrafts --buildExpired --buildFuture --watch --forceSyncStatic -e production --minify",
-    "build": "cd exampleSite; hugo --themesDir ../..",
+    "build": "cd exampleSite && hugo --themesDir ../..",
     "update": "hugo mod clean && hugo mod get -u ./... && hugo mod tidy"
   }
 }
