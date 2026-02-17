@@ -18,7 +18,6 @@ disableLanguages = ["fr"] # example: ["fr"] for disable french language
 
 ############################# Modules ##############################
 [module]
-disabled = true
 [module.hugoVersion]
 extended = true
 min = "0.87.0"
