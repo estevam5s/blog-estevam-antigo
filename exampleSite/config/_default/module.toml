@@ -33,37 +33,7 @@ path = "github.com/gethugothemes/hugo-modules/pwa"
 path = "github.com/gethugothemes/hugo-modules/images"
 
 [[imports]]
-path = "github.com/gethugothemes/hugo-modules/shortcodes/buttons"
-
-[[imports]]
-path = "github.com/gethugothemes/hugo-modules/shortcodes/codepen"
-
-[[imports]]
-path = "github.com/gethugothemes/hugo-modules/shortcodes/collapse"
-
-[[imports]]
-path = "github.com/gethugothemes/hugo-modules/shortcodes/notice"
-
-[[imports]]
-path = "github.com/gethugothemes/hugo-modules/shortcodes/video"
-
-[[imports]]
-path = "github.com/gethugothemes/hugo-modules/shortcodes/tabs"
-
-[[imports]]
-path = "github.com/gethugothemes/hugo-modules/shortcodes/image"
-
-[[imports]]
-path = "github.com/gethugothemes/hugo-modules/shortcodes/gallery"
-
-[[imports]]
-path = "github.com/gethugothemes/hugo-modules/shortcodes/table-of-contents"
-
-[[imports]]
-path = "github.com/gethugothemes/hugo-modules/shortcodes/youtube-lite"
-
-[[imports]]
-path = "github.com/gethugothemes/hugo-modules/shortcodes/vimeo-lite"
+path = "github.com/gethugothemes/hugo-modules/shortcodes"
 
 [[imports]]
 path = "github.com/gethugothemes/hugo-modules/seo-tools/baidu-analytics"
