@@ -1,0 +1,129 @@
+#################### default parameters ################################
+# favicon
+favicon = "images/favicon.png"
+# logo
+logo = "images/logo.png"
+# use `x` with logo_width, example: "100x".
+# Note: logo_width is not work with .svg file
+logo_width = "150x"
+# logo text will only show when logo is missing.
+logo_text = "Geeky"
+# navbar fixed to top
+navbar_fixed = false
+# OpenGraph / Twitter Card metadata
+description = "Blog de tecnologia, programação e desenvolvimento"
+author = "Estevam Souza"
+author_multi = ["Estevam Souza"]
+image = "images/logo.png" # this image will be used as fallback if a page has no image of its own
+# contact info
+address = "Brasil"
+mobile = "+55 (11) 99999-9999"
+email = "contato@estevam.dev"
+# contact form action
+contact_form_action = "#" # contact form works with https://formspree.io
+# search
+search = true
+
+# Posts related Titles & Contents
+categories_title = "Categorias do Blog"
+posts_title = "Destaques"
+featured_post_title = "Post em Destaque"
+recent_post_title = "Post Recente"
+featured_post_button = "Destaques"
+recent_post_button = "Recentes"
+read_more_button = "Leia mais"
+previous_button = "Anterior"
+next_button = "Próximo"
+related_posts = "Posts Relacionados"
+showing_posts = "Mostrando Posts de"
+no_categories_found = "Nenhuma Categoria Encontrada"
+no_tags_found = "Nenhuma Tag Encontrada"
+
+mainSections = ["blog"]
+# about widget content
+about_widget_content = "Desenvolvedor apaixonado por tecnologia, programação e inovação. Aqui compartilho conhecimento, experiências e tutoriais sobre desenvolvimento de software."
+# footer content
+footer_content = "Blog de tecnologia e programação. Compartilhando conhecimento e experiências sobre desenvolvimento de software."
+# custom script on header, example: custom_script= "<script>console.log(\"Hello World\")</script>" 
+custom_script= ""
+# copyright
+theme_copyright = true
+copyright = "Copyright © Estevam Souza"
+
+# 404
+error_404_text = "404 Página Não Encontrada!"
+error_404_button = "Voltar ao Início"
+
+# Preloader
+[preloader]
+enable = false
+preloader = "" # use jpg, png, svg or gif format.
+
+# Banner
+[banner]
+enable = true
+title_large = "Bem-vindo **!**"
+title_small = "ao Blog do Estevam"
+image = "images/banner.png"
+background_image = "/images/banner-bg-shape.svg"
+content = "Desenvolvedor apaixonado por tecnologia. Aqui compartilho artigos, tutoriais e experiências sobre programação e desenvolvimento de software."
+button_label = "Saiba Mais Sobre Mim"
+button_link = "about/"
+
+# Advertise
+[advertisement]
+image = "images/promotion.png"
+link = "https://gethugothemes.com/"
+
+# cookies
+[cookies]
+enable = false
+expire_days = 2
+content = "Este site usa cookies. Ao continuar navegando, você concorda com o uso deles."
+button = "Aceito"
+
+######################## sidebar widgets #########################
+[widgets]
+sidebar = ["about", "categories", "recent-post", "newsletter"]
+# available widget : about,categories,newsletter,recent-post
+
+
+# Subscription
+[subscription]
+enable = false
+newsletter_title = "Newsletter"
+newsletter_invitation = "Junte-se a milhares de leitores e receba os melhores artigos diretamente no seu e-mail!"
+newsletter_placeholder = "Digite e pressione Enter"
+newsletter_reminder_a = "Ao se cadastrar, você concorda com a"
+newsletter_reminder_b = "Política de Privacidade"
+newsletter_button = "Cadastrar"
+# mailchimp subsciption
+mailchimp_form_action = "https://gmail.us4.list-manage.com/subscribe/post?u=463ee871f45d2d93748e77cad&amp;id=a0a2c6d074" # replace this url with yours
+mailchimp_form_name = "b_463ee871f45d2d93748e77cad_a0a2c6d074" # replace this code with yours
+
+
+############################# social site ########################
+[[social]]
+title = "facebook"
+icon = "fab fa-facebook"
+link = "#"
+
+[[social]]
+title = "twitter"
+icon = "fab fa-twitter"
+link = "#"
+
+[[social]]
+title = "instagram"
+icon = "fab fa-instagram"
+link = "#"
+
+[[social]]
+title = "github"
+icon = "fab fa-github"
+link = "#"
+
+[[social]]
+title = "linkedin"
+icon = "fab fa-linkedin"
+link = "#"

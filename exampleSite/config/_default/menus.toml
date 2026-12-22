@@ -1,0 +1,56 @@
+############# Navegação em Português ##############
+
+# menu principal
+[[main]]
+name = "Início"
+url = ""
+weight = 1
+
+[[main]]
+name = "Sobre"
+url = "about/"
+weight = 2
+
+[[main]]
+name = "Contato"
+url = "contact/"
+weight = 3
+
+[[main]]
+name = "Páginas"
+url = "#"
+weight = 3
+hasChildren = true
+
+  [[main]]
+  parent = "Páginas"
+  name = "Tags"
+  url = "tags/"
+  weight = 1
+
+  [[main]]
+  parent = "Páginas"
+  name = "Categorias"
+  url = "categories/"
+  weight = 2
+
+# menu do rodapé
+[[footer]]
+name = "Início"
+url = "/"
+weight = 1
+
+[[footer]]
+name = "Sobre"
+url = "about/"
+weight = 2
+
+[[footer]]
+name = "Contato"
+url = "contact/"
+weight = 3
+
+[[footer]]
+name = "Política de Privacidade"
+url = "privacy-policy/"
+weight = 4
